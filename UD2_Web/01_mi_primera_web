@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Primera Web en TIC II</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>¡Bienvenido/a a mi Primera Web!</h1>
+        <p>Servida en tiempo real con Five-Server</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Sobre esta práctica</h2>
+            <p>Estoy aprendiendo la estructura básica de HTML5 y cómo enlazar hojas de estilo CSS3.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Asignatura de TIC II (2º Bachillerato)</p>
+    </footer>
+</body>
+</html>
+```
+
+Copia y pega el siguiente código dentro de tu archivo **style.css**:
+
+```
+/* Estilos básicos para la primera web */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333333;
+    margin: 0;
+    padding: 20px;
+}
+
+header {
+    background-color: #2f5496;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+main {
+    background-color: white;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+footer {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 0.9em;
+    color: #666666;
+}
+```
+
+---
